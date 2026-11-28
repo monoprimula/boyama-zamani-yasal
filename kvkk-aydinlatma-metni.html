@@ -7,20 +7,29 @@
 <meta name="theme-color" content="#5ACBFA">
 <link rel="icon" href="icon.png">
 <style>
-:root{--bg:#EAF8FC;--card:#fff;--text:#12346B;--muted:#4d6f88;--accent:#0b74c9;--line:#cfe9f3;--brand:#5ACBFA}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1d2b;--card:#16283a;--text:#e6f2fa;--muted:#9bb6c9;--accent:#7cc8ff;--line:#26405a;--brand:#2a7fa8}}
+:root{--bg:#EAF8FC;--card:#fff;--text:#12346B;--muted:#4d6f88;--accent:#0b74c9;--line:#cfe9f3;--brand:#5ACBFA;--head:#f3fbfe}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1d2b;--card:#16283a;--text:#e6f2fa;--muted:#9bb6c9;--accent:#7cc8ff;--line:#26405a;--brand:#2a7fa8;--head:#1c3349}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{background:var(--brand);padding:20px 16px;text-align:center}
 header img{width:72px;height:72px;border-radius:18px;background:#fff;display:block;margin:0 auto 8px}
 header a{color:#fff;font-weight:800;font-size:1.25rem;text-decoration:none}
-main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+main{max-width:820px;margin:0 auto;padding:24px 16px 64px}
 article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px}
-h1{font-size:1.6rem;line-height:1.3;margin:0 0 4px}
+h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
 h2{font-size:1.15rem;margin:28px 0 8px;color:var(--accent)}
+h3{font-size:1.02rem;margin:20px 0 6px}
 p,li{margin:0 0 10px;overflow-wrap:anywhere}
-ul{padding-left:22px;margin:0 0 10px}
-.meta{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+ul,ol{padding-left:22px;margin:0 0 10px}
+code{font-size:.9em;background:var(--head);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+blockquote{margin:0 0 12px;padding:8px 14px;border-left:4px solid var(--brand);background:var(--head);border-radius:6px}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+.table{overflow-x:auto;margin:0 0 14px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--head)}
+nav.pages{margin-top:20px;font-size:.95rem}
+nav.pages a{display:inline-block;margin:0 12px 6px 0}
 a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:24px}
 </style>
@@ -29,16 +38,144 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:24px}
 <header><a href="index.html"><img src="icon.png" alt="">Boyama Zamanı</a></header>
 <main>
 <article>
-<h1>Boyama Zamanı – KVKK Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 28 Kasım 2026</p>
-<p>Veri sorumlusu: Esra KÜÇÜK (Türkiye). Başvuru kanalı: <a href="mailto:e-kck@hotmail.com.tr">e-kck@hotmail.com.tr</a>. Yürürlük tarihi: 28.11.2026.</p>
-<h2>Oyun ve destek işlemleri</h2>
-<p>Uygulama hesap açtırmaz. Cihazda oluşan çizim hareketleri ve oyun sonuçları oynanışı sürdürmek, tercihler ses ayarlarını hatırlamak için yerel depolamaya yazılır. Geliştiriciye bu kayıtları aktaran bir oyun servisi tespit edilmemiştir. Görselin galeriye aktarılması kullanıcının cihazında verdiği komut ile gerçekleşir. Sistem seslendirme servisine hazır oyun cümleleri iletilir.</p>
-<p>Ebeveynin kendiliğinden gönderdiği başvurularda gönderen adresi, mesaj içeriği ve başvuru tarihi iletişim kanalından elde edilebilir. Amaç başvuruyu değerlendirmek ve yanıtlamaktır. Bu veriler, KVKK m. 5/2-f (veri sorumlusunun meşru menfaati) ve başvurunun yanıtlanması kapsamında m. 5/2-ç (hukuki yükümlülüğün yerine getirilmesi) hukuki sebeplerine dayanılarak işlenir. Başvuru içeriği üçüncü kişilerle paylaşılmaz; yalnızca kanunen yetkili kurumların talebi hâlinde aktarılabilir. Yazışmalar, e-posta hizmet sağlayıcısının (Microsoft Outlook/Hotmail) sunucularında tutulur; bu sağlayıcının sunucuları yurt dışında bulunabilir. Başvuru sonuçlandıktan sonra yazışmalar gereğinden uzun saklanmaz. Çocuğun kişisel bilgilerini göndermeyiniz.</p>
-<h2>Başvuru hakları</h2>
-<p>6698 sayılı Kanun’un uygulanması hâlinde ilgili kişi, verilerinin işlenip işlenmediğini öğrenebilir, bilgi isteyebilir, amacına uygun kullanımı ve alıcıları sorabilir. Koşulları oluştuğunda düzeltme, silme veya yok etme ve işlemin alıcılara bildirilmesini isteyebilir. Münhasıran otomatik analiz sonucu aleyhine bir sonuca itiraz edebilir ve hukuka aykırı işlemeden doğan zararının giderilmesini talep edebilir. Yasal temsilci başvurusunda temsil yetkisinin doğrulanması gerekebilir.</p>
-<p>Başvurularınızı <a href="mailto:e-kck@hotmail.com.tr">e-kck@hotmail.com.tr</a> adresine iletebilirsiniz. Başvurular en geç otuz gün içinde ücretsiz olarak sonuçlandırılır. <a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-">KVKK aydınlatma rehberi</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">GDPR metni</a></p>
+<h1>BOYAMA ZAMANI — KİŞİSEL VERİLERİN İŞLENMESİNE İLİŞKİN AYDINLATMA METNİ</h1>
+<p><strong>Aydınlatma tarihi:</strong> 28.11.2026<br>
+<strong>Uygulama sürümü:</strong> 1.0.0 (Android versionCode 3)<br>
+<strong>Paket adı:</strong> <code>com.boyamaoyunu.app</code></p>
+<p>Bu Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi ve ilgili mevzuat uyarınca hazırlanmıştır.</p>
+<h2>1. Veri sorumlusunun kimliği</h2>
+<p>Kişisel verileriniz, veri sorumlusu sıfatıyla Türkiye'de bulunan gerçek kişi <strong>Esra KÜÇÜK</strong> tarafından, aşağıda açıklanan sınırlı amaçlarla işlenebilir.</p>
+<ul>
+<li><strong>Uygulama:</strong> Boyama Zamanı</li>
+<li><strong>Veri sorumlusu:</strong> Esra KÜÇÜK</li>
+<li><strong>E-posta:</strong> <a href="mailto:e-kck@hotmail.com.tr">e-kck@hotmail.com.tr</a></li>
+<li><strong>Ticari unvan:</strong> Bulunmamaktadır; uygulama bireysel geliştirici tarafından sunulmaktadır.</li>
+</ul>
+<h2>2. İlgili kişi grupları</h2>
+<ul>
+<li>Uygulamayı kullanan çocuklar;</li>
+<li>Çocuğun ebeveyni veya yasal temsilcisi;</li>
+<li>Uygulama hakkında Geliştiriciye destek, geri bildirim veya hukuki başvuru ileten kişiler.</li>
+</ul>
+<p>Çocuklardan doğrudan iletişim bilgisi veya kimlik bilgisi istenmez. Uygulamada hesap, giriş, profil veya kullanıcı adı bulunmaz.</p>
+<h2>3. İşlenen veri kategorileri, amaçlar, yöntem ve hukuki sebepler</h2>
+<h3>A. Cihaz üzerinde yerel olarak tutulan uygulama verileri</h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veri kategorisi / örnek</th>
+<th>İşleme amacı</th>
+<th>Elde edilme yöntemi</th>
+<th>KVKK m.5 kapsamındaki değerlendirilen hukuki sebep</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uygulama kullanım/tercih verileri: müzik, ses efekti ve titreşim ayarları</td>
+<td>Kullanıcı tercihlerini hatırlamak</td>
+<td>Kullanıcının cihazdaki seçimiyle, uygulama içinde otomatik</td>
+<td>m.5/2-f: Veri sorumlusunun meşru menfaati; temel hak ve özgürlüklere zarar vermeme koşulu ve ölçülülük değerlendirmesi saklıdır</td>
+</tr>
+<tr>
+<td>Oyun ilerleme verileri: yıldızlar ve tamamlanan etkinlikler</td>
+<td>İlerlemeyi göstermek ve oyuna kaldığı yerden devam etmek</td>
+<td>Uygulama içi etkileşimler sonucunda, cihazda otomatik</td>
+<td>m.5/2-f: Uygulamanın temel işlevinin sunulmasına yönelik meşru menfaat; çocukların menfaatleri ayrıca gözetilir</td>
+</tr>
+<tr>
+<td>Boyama verileri: çizgi/renk bilgileri ve son açılan resim</td>
+<td>Boyama çalışmasını saklamak ve devam ettirmek</td>
+<td>Kullanıcının uygulama içindeki çizim/renk işlemleri sonucunda, cihazda otomatik</td>
+<td>m.5/2-f: Kullanıcının beklediği yerel işlevi sağlama; ölçülülük ve çocukların üstün yararı gözetilir</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bu kayıtlar uygulamanın cihaz alanında saklanır. Uygulamanın kaynak kodunun mevcut teknik envanterine göre bu veriler Geliştiriciye ait bir sunucuya gönderilmez ve Geliştirici tarafından uzaktan görüntülenemez. Yerel verilerin KVKK anlamında kişisel veri sayılıp sayılmadığı, belirli bir kişiyle ilişkilendirilebilir olup olmadığına göre değişebilir; hukuki değerlendirme bu ihtimali göz önünde bulundurur.</p>
+<p><strong>Hukuki sebep notu:</strong> m.5/2-f ancak somut menfaat değerlendirmesi, gereklilik ve ilgili kişinin temel hak ve özgürlüklerine zarar vermeme koşulları birlikte karşılanıyorsa kullanılabilir. Çocuklara yönelik uygulamada bu denge testi yazılı olarak saklanmalıdır. Sırf uygulamada veri tutulması, otomatik olarak m.5/2-ç (hukuki yükümlülük) sebebini oluşturmaz. m.5/2-c (sözleşmenin kurulması/ifası) ise geçerli bir sözleşme ilişkisinin ve tarafların belirlenmesinin somut olayda kurulmasına bağlıdır; bu nedenle mevcut taslakta genel ve otomatik dayanak olarak kullanılmamıştır.</p>
+<h3>B. Ebeveyn/yasal temsilci tarafından e-posta ile iletilen veriler</h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veri kategorisi / örnek</th>
+<th>İşleme amacı</th>
+<th>Elde edilme yöntemi</th>
+<th>Hukuki sebep</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>İletişim verisi: e-posta adresi ve gönderici adı</td>
+<td>Başvuruyu yanıtlamak, iletişimi sürdürmek</td>
+<td>Ebeveynin/yasal temsilcinin kendi isteğiyle e-posta göndermesi</td>
+<td>m.5/2-f: Başvuruya cevap verme ve iletişim talebini yürütmeye ilişkin meşru menfaat</td>
+</tr>
+<tr>
+<td>Talep ve işlem güvenliği verisi: mesaj içeriği, konu, talep ve gerekli yazışma kayıtları</td>
+<td>Destek sağlamak, talebi incelemek ve sonuçlandırmak</td>
+<td>E-postanın içeriğinden doğrudan</td>
+<td>m.5/2-f; hukuki uyuşmazlıkta m.5/2-e (bir hakkın tesisi, kullanılması veya korunması)</td>
+</tr>
+<tr>
+<td>Hukuki/idarî kayıtlar (yalnızca gerekli olduğunda)</td>
+<td>Kanuni yükümlülükleri yerine getirmek ve hakları korumak</td>
+<td>İlgili başvuru veya hukuki süreçten</td>
+<td>Somut yükümlülüğe göre m.5/2-ç ve/veya m.5/2-e</td>
+</tr>
+</tbody>
+</table></div>
+<p>E-posta gönderilmesi uygulamayı kullanmanın şartı değildir. Ebeveynlerin başvuru için gerekli olmayan çocuk fotoğrafı, ses kaydı, sağlık bilgisi, okul bilgisi veya benzeri hassas verileri göndermemeleri istenir.</p>
+<h2>4. Özel nitelikli kişisel veriler</h2>
+<p>Uygulamada özel nitelikli kişisel veri toplanması veya işlenmesi amaçlanmamaktadır. Çocuktan sağlık, biyometrik, genetik, dinî, siyasî veya benzeri özel nitelikli bilgi istenmez. Ebeveynin e-posta içeriğine kendi iradesiyle bu tür bir bilgi eklemesi hâlinde, söz konusu bilginin işlenmesi ayrıca değerlendirilir; başvuru için zorunlu olmayan bu tür bilgilerin gönderilmemesi gerekir.</p>
+<h2>5. Kişisel verilerin aktarılabileceği alıcı grupları ve aktarım amaçları</h2>
+<ul>
+<li><strong>Microsoft Outlook/Hotmail:</strong> Ebeveynin Geliştiriciye gönderdiği e-posta mesajlarının teslimi, saklanması ve yanıtlanması amacıyla.</li>
+<li><strong>Google / Android yedekleme hizmetleri:</strong> Cihaz ve kullanıcı ayarlarında yedekleme etkinse, yerel uygulama verilerinin işletim sistemi tarafından yedeklenmesi veya geri yüklenmesi amacıyla. Geliştirici bu yedeklere erişmez.</li>
+<li><strong>Cihazın TTS sağlayıcısı:</strong> Uygulama içindeki sabit metinlerin seslendirilmesi için; kullanılan motorun çalışma biçimi cihaz ayarlarına bağlıdır.</li>
+<li><strong>Google Play:</strong> Uygulamanın mağaza üzerinden dağıtımı ve mağaza hesabı işlevleri kapsamında Google tarafından bağımsız yürütülen işlemler.</li>
+</ul>
+<p>Uygulamanın beyan edilen mevcut sürümünde reklam ağı, analitik, çökme raporlama, sosyal giriş, bulut kullanıcı hesabı veya kullanıcı verisini Geliştiriciye ileten bir SDK bulunmamaktadır.</p>
+<h2>6. Yurt dışına aktarım hakkında</h2>
+<p>Microsoft Outlook/Hotmail ve Android/Google yedekleme hizmetleri, kendi hizmet altyapıları ve hesap yapılandırmaları çerçevesinde verileri Türkiye dışında işleyebilir veya yurt dışından erişilebilir kılabilir. Uygulama içindeki yerel verilerin Android tarafından yedeklenmesi, Geliştiricinin kendi sunucusuna veri göndermesi değildir; ancak üçüncü taraf işletim sistemi/bulut hizmeti kapsamında ayrı bir veri işleme faaliyeti doğurabilir.</p>
+<p>KVKK'nın 9. maddesi ve 10.07.2024 tarihli Yurt Dışına Aktarım Yönetmeliği uyarınca yurt dışına aktarım, m.5 veya m.6'daki işleme şartlarından birinin bulunması ve aktarım için yeterlilik kararı, uygun güvence ya da kanunda düzenlenen istisnai aktarım koşullarından birinin sağlanması çerçevesinde değerlendirilmelidir. Uygun güvence yöntemlerinden biri standart sözleşme ise, mevzuattaki bildirim yükümlülükleri de yerine getirilmelidir.</p>
+<p><strong>Yayın öncesi teyit gereklidir:</strong> Microsoft tüketici Outlook/Hotmail hesabının veri işleme koşulları, işleme ülkeleri ve aktarım mekanizması ile Android/Google yedeklemesinin gerçek kapsamı belirlenmelidir. Bu bilgiler doğrulanmadan, belirli bir ülke veya aktarım mekanizması varmış gibi beyanda bulunulamaz. Gerekli m.9 koşulu sağlanamıyorsa e-posta/backup hizmeti veya uygulama yapılandırması değiştirilmelidir.</p>
+<h2>7. Saklama süresi</h2>
+<ul>
+<li>Cihazdaki yerel uygulama verileri, kullanıcı/ebeveyn sıfırlayana, uygulamayı kaldırana veya cihazın uygulama verisini temizleyene kadar tutulur.</li>
+<li>Galeriye kaydedilen resimler, kullanıcı/ebeveyn silene kadar cihazda kalır; Geliştirici tarafından saklanmaz.</li>
+<li>E-posta yazışmalarının, başvurunun sonuçlanması veya son yazışmadan sonra kural olarak <strong>1 yıl</strong> tutulması; sürenin sonunda silinmesi/yok edilmesi öngörülmektedir. Uyuşmazlık veya kanuni yükümlülük varsa ilgili kayıtlar gerekli süre boyunca tutulabilir.</li>
+<li>Android/Google yedeklerinin saklanması ilgili hizmet sağlayıcının politika ve ayarlarına tabidir; Geliştiricinin bu yedekleri silme imkânı yoktur.</li>
+</ul>
+<h2>8. Veri toplama yöntemi</h2>
+<p>Uygulama verileri, uygulama içindeki kullanıcı eylemleri sonucunda otomatik olarak ve cihazdaki uygulama depolama alanı üzerinden elde edilir. Geliştiriciye ulaşan e-posta verileri ise ebeveyn/yasal temsilci tarafından doğrudan e-posta yoluyla iletilir.</p>
+<p>Android manifestindeki <code>INTERNET</code> izni tek başına veri gönderildiğini göstermez. Mevcut teknik beyana göre Uygulamanın kendi kodunda kişisel verileri Geliştiriciye gönderen ağ çağrısı bulunmamaktadır.</p>
+<h2>9. İlgili kişinin KVKK m.11 kapsamındaki hakları</h2>
+<p>İlgili kişi;</p>
+<ol>
+<li>Kişisel verisinin işlenip işlenmediğini öğrenme,</li>
+<li>İşlenmişse buna ilişkin bilgi talep etme,</li>
+<li>İşlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme,</li>
+<li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+<li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
+<li>KVKK m.7 şartları çerçevesinde silinmesini veya yok edilmesini isteme,</li>
+<li>Düzeltme/silme işlemlerinin aktarılan üçüncü kişilere bildirilmesini isteme,</li>
+<li>Münhasıran otomatik sistemlerce analiz edilmesi sonucunda aleyhine bir sonuç çıkmasına itiraz etme,</li>
+<li>Kanuna aykırı işleme nedeniyle zarara uğramışsa zararın giderilmesini talep etme</li>
+</ol>
+<p>haklarına sahiptir.</p>
+<h2>10. Başvuru yöntemi ve cevap süresi</h2>
+<p>KVKK kapsamındaki başvurular, Kanun'un 13. maddesi ve Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'de öngörülen yöntemlerle yapılmalıdır. Başvurunun kim tarafından yapıldığının ve çocuk adına başvuru yapılıyorsa yasal temsil yetkisinin doğrulanması için gerekli ve ölçülü bilgiler istenebilir.</p>
+<p><strong>Genel iletişim:</strong> <a href="mailto:e-kck@hotmail.com.tr">e-kck@hotmail.com.tr</a><br>
+<strong>Başvuru yöntemleri:</strong> İmzalı yazılı başvuru, KEP, güvenli elektronik imza, mobil imza veya ilgili kişinin daha önce veri sorumlusuna bildirdiği ve veri sorumlusu sisteminde kayıtlı bulunan e-posta adresi gibi mevzuatta sayılan yöntemler. İlk kez kullanılan sıradan e-posta adresinin her durumda usulüne uygun KVKK başvurusu sayılacağı varsayılmamalıdır.</p>
+<p>Başvurular, niteliğine göre en kısa sürede ve en geç 30 gün içinde sonuçlandırılır. Başvurunun reddedilmesi, cevabın yetersiz olması veya süresinde cevap verilmemesi hâlinde KVKK m.14'teki şikâyet yolu ve süreleri saklıdır.</p>
+<p>Ayrıntılı yöntem için <a href="kvkk-basvuru-rehberi.html">KVKK Başvuru Rehberi</a> kullanılabilir.</p>
+<h2>11. Çocuklara ilişkin açıklama</h2>
+<p>Uygulama çocuklar için tasarlanmıştır. Çocuklardan doğrudan kişisel bilgi toplanması hedeflenmez. Ebeveyn/yasal temsilciler, cihazdaki yerel verileri uygulamanın sıfırlama özelliğiyle silebilir. Ebeveynin kendi isteğiyle e-posta göndermesi dışında Geliştiriciye doğrudan kişisel veri iletilmediği beyan edilmiştir.</p>
+<h2>12. İletişim</h2>
+<p><strong>Veri Sorumlusu:</strong> Esra KÜÇÜK<br>
+<strong>E-posta:</strong> <a href="mailto:e-kck@hotmail.com.tr">e-kck@hotmail.com.tr</a><br>
+<strong>Uygulama:</strong> Boyama Zamanı</p>
 </article>
+<nav class="pages"><a href="gizlilik-politikasi.html">Gizlilik Politikası</a><a href="kullanim-kosullari.html">Kullanım Koşulları</a><a href="kvkk-basvuru-rehberi.html">KVKK Başvuru ve Veri Silme Rehberi</a><a href="cocuklar-ve-ebeveynler.html">Çocuklar ve Ebeveynler İçin Gizlilik</a><a href="fikri-mulkiyet.html">Fikrî Mülkiyet ve Üçüncü Taraf Bildirimi</a></nav>
 <footer>© 2026 Boyama Zamanı · Esra KÜÇÜK</footer>
 </main>
 </body>
